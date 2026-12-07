@@ -15,7 +15,7 @@ import org.springframework.transaction.annotation.Transactional;
 import java.util.List;
 
 @RunWith(SpringRunner.class)
-@SpringBootTest
+@SpringBootTest(properties = "spring.datasource.url=jdbc:hsqldb:mem:alunoRepositoryTest")
 @Transactional
 public class AlunoRepositoryTest {
     @Autowired
